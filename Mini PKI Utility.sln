@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Mini PKI Utility", "Mini PKI Utility.vcxproj", "{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Debug|x64.ActiveCfg = Debug|x64
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Debug|x64.Build.0 = Debug|x64
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Debug|x86.ActiveCfg = Debug|Win32
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Debug|x86.Build.0 = Debug|Win32
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Release|x64.ActiveCfg = Release|x64
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Release|x64.Build.0 = Release|x64
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Release|x86.ActiveCfg = Release|Win32
+		{AC71DDFE-B4AB-4978-85F7-7444D47FBA10}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {67263B7A-E7A6-4C4C-9AF3-E9C7FAF0F567}
+	EndGlobalSection
+EndGlobal
